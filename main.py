@@ -1,4 +1,4 @@
-"""Write a two-sentence AI horror story for the make.fun bounty."""
+"""Write the two-sentence AI horror story to the grader output file."""
 
 import os
 from pathlib import Path
